@@ -1,0 +1,46 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+    content: [
+        "./index.html",
+        "./src/**/*.{js,ts,jsx,tsx}",
+    ],
+    theme: {
+        extend: {
+            colors: {
+                background: '#0A0A14', // Deep Void
+                primary: '#0A0A14',
+                accent: '#7B61FF',     // Plasma
+                text: '#F0EFF4',       // Ghost
+                surface: '#18181B',    // Graphite
+            },
+            fontFamily: {
+                heading: ['Sora', 'sans-serif'],
+                drama: ['"Instrument Serif"', 'serif'],
+                data: ['"Fira Code"', 'monospace'],
+            },
+            borderRadius: {
+                '4xl': '2rem',
+                '5xl': '3rem',
+            },
+            keyframes: {
+                scan: {
+                    '0%, 100%': { transform: 'translateY(0)' },
+                    '50%': { transform: 'translateY(100vh)' },
+                },
+                'pulse-path': {
+                    '0%, 100%': { strokeDashoffset: '200' },
+                    '50%': { strokeDashoffset: '0' },
+                }
+            },
+            animation: {
+                'spin-slow': 'spin 20s linear infinite',
+                'spin-reverse': 'spin 10s linear infinite reverse',
+                'spin-med': 'spin 15s linear infinite',
+                'scan': 'scan 3s ease-in-out infinite',
+                'scan-slow': 'scan 4s ease-in-out infinite',
+                'pulse-path': 'pulse-path 2s ease-in-out infinite',
+            }
+        },
+    },
+    plugins: [],
+}

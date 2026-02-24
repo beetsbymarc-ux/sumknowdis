@@ -22,7 +22,7 @@ export default function Navbar() {
         <div className="fixed top-0 left-0 w-full z-50 flex justify-center pt-6 px-4 pointer-events-none">
             <nav
                 ref={navRef}
-                className={`pointer-events-auto transition-all duration-700 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] flex items-center justify-between overflow-hidden
+                className={`pointer-events-auto transition-all duration-700 ease-in-out flex items-center justify-between overflow-hidden
           ${scrolled
                         ? 'w-full max-w-4xl bg-surface/60 backdrop-blur-xl rounded-[2rem] border border-white/5 py-3 px-6 shadow-2xl'
                         : 'w-full max-w-7xl bg-transparent rounded-none border-transparent py-4 px-2'
@@ -49,10 +49,11 @@ export default function Navbar() {
 
                 {/* CTA */}
                 <button
-                    className="btn-magnetic px-5 py-2.5 rounded-full bg-accent text-white font-heading text-sm font-medium shadow-[0_0_20px_rgba(123,97,255,0.15)]"
+                    className="btn-magnetic px-5 py-2.5 rounded-full font-heading text-sm font-medium"
+                    style={{ backgroundColor: '#7B61FF', color: '#fff', boxShadow: '0 0 20px rgba(123,97,255,0.3)' }}
                 >
-                    <div className="btn-bg-slide bg-white" />
-                    <span className="relative z-10 group-hover:text-background transition-colors duration-500">
+                    <div className="btn-bg-slide" style={{ backgroundColor: '#ffffff22' }} />
+                    <span className="relative z-10" style={{ color: '#fff' }}>
                         Take the diagnostic
                     </span>
                 </button>

@@ -44,15 +44,15 @@ export default function Hero() {
                         Diagnostic beyond
                     </span>
                     {/* Part 2: Massive Serif Italic Drama */}
-                    <span ref={q2Ref} className="font-drama italic text-7xl md:text-[8rem] lg:text-[10rem] leading-[0.85] text-accent mt-2 tracking-tight pr-4 opacity-0 mr-[-2rem]">
+                    <span ref={q2Ref} className="font-drama italic text-7xl md:text-[8rem] lg:text-[10rem] leading-[0.85] mt-2 tracking-tight pr-4 opacity-0 mr-[-2rem]" style={{ color: '#7B61FF' }}>
                         Hesitation.
                     </span>
                 </h1>
 
                 <div ref={btnRef} className="mt-12 opacity-0">
-                    <button className="btn-magnetic px-8 py-4 rounded-full bg-accent text-white font-heading text-lg font-medium tracking-wide shadow-[0_0_30px_rgba(123,97,255,0.3)] hover:shadow-[0_0_50px_rgba(123,97,255,0.5)] transition-all">
-                        <div className="btn-bg-slide bg-white" />
-                        <span className="relative z-10 text-white group-hover:text-background transition-colors duration-500">
+                    <button className="btn-magnetic px-8 py-4 rounded-full font-heading text-lg font-medium tracking-wide transition-all" style={{ backgroundColor: '#7B61FF', color: '#fff', boxShadow: '0 0 30px rgba(123,97,255,0.4)' }}>
+                        <div className="btn-bg-slide" style={{ backgroundColor: '#ffffff22' }} />
+                        <span className="relative z-10" style={{ color: '#fff' }}>
                             Take the diagnostic
                         </span>
                     </button>

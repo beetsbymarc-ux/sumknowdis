@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 import ScrollTrigger from 'gsap/ScrollTrigger'
-import ScrollTrigger from 'gsap/ScrollTrigger'
+import { Target, Activity, Clock, MousePointer2 } from 'lucide-react'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -106,7 +106,7 @@ function TelemetryTypewriter() {
                 <span className={`inline-block w-2.5 h-3.5 bg-accent ml-1 align-middle ${!isTyping ? 'animate-pulse' : ''}`} />
             </div>
             {/* Scanline effect */}
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-accent/5 to-transparent h-full w-full opacity-50 pointer-events-none animate-scan-slow" />
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-accent/5 to-transparent h-full w-full opacity-50 pointer-events-none animate-[scan_4s_ease-in-out_infinite]" />
         </div>
     )
 }
@@ -186,7 +186,7 @@ function CursorScheduler() {
                 className="absolute z-20 pointer-events-none drop-shadow-xl"
                 style={{ transformOrigin: 'top left' }}
             >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5 text-accent fill-accent" strokeWidth={1}><path d="m4 4 7.07 17 2.51-7.39L21 11.07z" /></svg>
+                <MousePointer2 className="w-5 h-5 text-accent fill-accent" strokeWidth={1} />
             </div>
         </div>
     )
@@ -216,7 +216,7 @@ export default function Features() {
                 {/* Card 1 */}
                 <div className="feature-card bg-surface/50 backdrop-blur-sm border border-white/5 rounded-[2rem] p-8 hover:bg-surface/80 transition-colors duration-500 shadow-2xl flex flex-col">
                     <div className="w-12 h-12 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center mb-6">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5 text-accent"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>
+                        <Target className="w-5 h-5 text-accent" />
                     </div>
                     <h3 className="font-heading font-semibold text-xl text-text mb-3">Decision-specific diagnostic</h3>
                     <p className="font-heading text-sm text-text/60 leading-relaxed shadow-sm">
@@ -228,7 +228,7 @@ export default function Features() {
                 {/* Card 2 */}
                 <div className="feature-card bg-surface/50 backdrop-blur-sm border border-white/5 rounded-[2rem] p-8 hover:bg-surface/80 transition-colors duration-500 shadow-2xl flex flex-col">
                     <div className="w-12 h-12 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center mb-6">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5 text-accent"><path d="M22 12h-4l-3 9L9 3l-3 9H2" /></svg>
+                        <Activity className="w-5 h-5 text-accent" />
                     </div>
                     <h3 className="font-heading font-semibold text-xl text-text mb-3">Names the hidden driver</h3>
                     <p className="font-heading text-sm text-text/60 leading-relaxed shadow-sm">
@@ -240,7 +240,7 @@ export default function Features() {
                 {/* Card 3 */}
                 <div className="feature-card bg-surface/50 backdrop-blur-sm border border-white/5 rounded-[2rem] p-8 hover:bg-surface/80 transition-colors duration-500 shadow-2xl flex flex-col">
                     <div className="w-12 h-12 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center mb-6">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5 text-accent"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                        <Clock className="w-5 h-5 text-accent" />
                     </div>
                     <h3 className="font-heading font-semibold text-xl text-text mb-3">Friction that lingers</h3>
                     <p className="font-heading text-sm text-text/60 leading-relaxed shadow-sm">

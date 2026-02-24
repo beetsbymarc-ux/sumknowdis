@@ -39,7 +39,7 @@ export default function CTA() {
                 </p>
 
                 <div className="cta-reveal">
-                    <button className="btn-magnetic px-10 py-5 rounded-full bg-accent text-white font-heading text-xl font-medium tracking-wide shadow-[0_0_40px_rgba(123,97,255,0.4)] hover:shadow-[0_0_60px_rgba(123,97,255,0.6)] transition-all">
+                    <button className="btn-magnetic px-10 py-5 rounded-full bg-accent text-white font-heading text-xl font-medium tracking-wide transition-all" style={{ boxShadow: '0 0 40px rgba(123,97,255,0.4)' }}>
                         <div className="btn-bg-slide bg-white" />
                         <span className="relative z-10 text-white group-hover:text-background transition-colors duration-500">
                             Take the diagnostic

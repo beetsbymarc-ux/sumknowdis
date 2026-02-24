@@ -11,7 +11,7 @@ import Footer from './components/Footer'
 
 function App() {
   return (
-    <main className="relative bg-background min-h-screen">
+    <main className="relative bg-background min-h-screen selection:bg-accent/40 selection:text-white">
       <Navbar />
       <Hero />
       <Features />

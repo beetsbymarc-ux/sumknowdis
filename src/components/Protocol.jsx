@@ -11,10 +11,10 @@ const STEPS = [
         title: "Name the decision",
         desc: "Two anchor questions. You describe the decision and where you are with it. The diagnostic only works if it's about something real.",
         AnimComponent: () => (
-            <svg viewBox="0 0 100 100" className="w-full h-full stroke-accent/40 animate-spin-slow" fill="none" strokeWidth="1">
+            <svg viewBox="0 0 100 100" className="w-full h-full stroke-accent/40 animate-[spin_20s_linear_infinite]" fill="none" strokeWidth="1">
                 <circle cx="50" cy="50" r="40" strokeDasharray="4 4" />
-                <circle cx="50" cy="50" r="30" strokeDasharray="4 4" className="animate-spin-reverse origin-center" />
-                <rect x="25" y="25" width="50" height="50" className="animate-spin-med origin-center" />
+                <circle cx="50" cy="50" r="30" strokeDasharray="4 4" className="animate-[spin_10s_linear_infinite_reverse] origin-center" />
+                <rect x="25" y="25" width="50" height="50" className="animate-[spin_15s_linear_infinite] origin-center" />
             </svg>
         )
     },
@@ -27,7 +27,7 @@ const STEPS = [
                 {/* Grid dots background */}
                 <div className="absolute inset-0 opacity-20" style={{ backgroundImage: 'radial-gradient(circle, #7B61FF 1px, transparent 1px)', backgroundSize: '10px 10px' }} />
                 {/* Scanning laser line */}
-                <div className="absolute top-0 left-0 w-full h-[2px] bg-accent shadow-[0_0_10px_#7B61FF] animate-scan" />
+                <div className="absolute top-0 left-0 w-full h-[2px] bg-accent shadow-[0_0_10px_#7B61FF] animate-[scan_3s_ease-in-out_infinite]" />
             </div>
         )
     },
@@ -41,7 +41,7 @@ const STEPS = [
                     d="M0 25 L30 25 L40 5 L50 45 L60 25 L100 25"
                     strokeDasharray="200"
                     strokeDashoffset="200"
-                    className="animate-pulse-path"
+                    className="animate-[pulse-path_2s_ease-in-out_infinite]"
                 />
             </svg>
         )
